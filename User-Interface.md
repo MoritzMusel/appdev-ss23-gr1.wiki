@@ -16,8 +16,6 @@ Im Multiplayer kann der Spieler den Namen der Schlange definieren und anschließ
 
 Diese Navigationsrichtlinien greifen auch, wenn der Back-Button des Smartphones verwendet wird.
 
-### Fragments:
-
 ### Theme & Styles:
 Als Theme wurde standardmäßig ein Dark-Theme ohne ActionBar definiert.
 Die gesamte App läuft im Landscape Format.
