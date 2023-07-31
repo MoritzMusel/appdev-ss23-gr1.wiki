@@ -1,5 +1,9 @@
 
 ### Navigation Graph
+
+![NavGraph](https://github.com/MoritzMusel/appdev-ss23-gr1/assets/62890716/b5700687-5fd9-40ce-9ec2-1ff1319cd6d6)
+
+
 Der Navigation Graph beinhaltet den Loading-Screen, den Hauptmenü-Screen, das Singleplayer-Fragment, das den GameOver-Screen mit Score nach dem Singleplayer, das About Fragment, das Score Fragment, das Multiplayer-Menü, den MultiplayerGame-Screen und den MultiplayerGameOver-Screen.
 Navigation:
 Der Loading-Sceen leitet den Spieler automatisch nach drei Sekunden zum Hauptmenü weiter.
