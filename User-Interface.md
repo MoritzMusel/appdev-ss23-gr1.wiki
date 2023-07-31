@@ -13,6 +13,7 @@ Im Multiplayer kann der Spieler den Namen der Schlange definieren und anschließ
 * Hauptmenü <-> Highscore
 * Hauptmenü <-> Singleplayer -> Singleplayer GameOver -> Hauptmenü
 * Hauptmenü <-> Multiplayermenü -> MultiplayerGame -> Hauptmenü oder Multiplayer GameOver -> Hauptmenü
+
 Diese Navigationsrichtlinien greifen auch, wenn der Back-Button des Smartphones verwendet wird.
 
 ### Fragments:
