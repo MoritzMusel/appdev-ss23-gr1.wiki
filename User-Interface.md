@@ -8,11 +8,11 @@ Einmal am Hauptmenü angekommen, kann der Spieler nicht mehr auf den Loading-Scr
 Im Multiplayer kann der Spieler den Namen der Schlange definieren und anschließend ein Match suchen.
 
 **Genaue Navigationsrichtlinien:**
- * Smartphone <-> Loading Screen -> Hauptmenü
- * Hauptmenü <-> About
- * Hauptmenü <-> Highscore
- * Hauptmenü <-> Singleplayer -> Singleplayer GameOver -> Hauptmenü
- * Hauptmenü <-> Multiplayermenü -> MultiplayerGame -> Hauptmenü oder Multiplayer GameOver -> Hauptmenü
+* Smartphone <-> Loading Screen -> Hauptmenü
+* Hauptmenü <-> About
+* Hauptmenü <-> Highscore
+* Hauptmenü <-> Singleplayer -> Singleplayer GameOver -> Hauptmenü
+* Hauptmenü <-> Multiplayermenü -> MultiplayerGame -> Hauptmenü oder Multiplayer GameOver -> Hauptmenü
 Diese Navigationsrichtlinien greifen auch, wenn der Back-Button des Smartphones verwendet wird.
 
 ### Fragments:
