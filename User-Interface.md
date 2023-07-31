@@ -1,6 +1,5 @@
 
 ### Navigation Graph:
- 
 Der Navigation Graph beinhaltet den Loading-Screen, den Hauptmenü-Screen, das Singleplayer-Fragment, das den GameOver-Screen mit Score nach dem Singleplayer, das About Fragment, das Score Fragment, das Multiplayer-Menü, den MultiplayerGame-Screen und den MultiplayerGameOver-Screen.
 Navigation:
 Der Loading-Sceen leitet den Spieler automatisch nach drei Sekunden zum Hauptmenü weiter.
